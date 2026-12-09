@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FBF9F4" />
+  <meta
+    name="description"
+    content="Dew of Hermon Montessori School — Term Activities & Pictorial Excerpts (September – November 2026). Official interactive chronicle of academic, cultural, and extracurricular events."
+  />
+  <title>Dew of Hermon Montessori School — Term Activities &amp; Pictorial Excerpts (Sept – Nov 2026)</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Subtle Top Reading Progress & Minimal Navigation Bar -->
+  <header class="site-chrome" id="siteChrome" aria-label="Publication navigation">
+    <div class="chrome-progress" aria-hidden="true">
+      <div class="chrome-progress__bar" id="scrollProgressBar"></div>
+    </div>
+    <div class="chrome-inner">
+      <a href="#hero" class="chrome-brand" aria-label="Return to Dew of Hermon Montessori School opening">
+        <img
+          src="assets/logo.png"
+          alt="Dew of Hermon Montessori School logo"
+          class="chrome-brand__logo"
+          width="450"
+          height="150"
+          decoding="async"
+        />
+        <span class="chrome-brand__text">
+          <span class="chrome-brand__name-short">Dew of Hermon</span>
+          <span class="chrome-brand__name-full">Dew of Hermon Montessori</span>
+        </span>
+      </a>
+
+      <div class="chrome-status" aria-live="polite">
+        <span class="chrome-status__index" id="activeChapterIndex">00</span>
+        <span class="chrome-status__divider">/</span>
+        <span class="chrome-status__total">08</span>
+        <span class="chrome-status__label" id="activeChapterTitle">Term Chronicle</span>
+      </div>
+
+      <button
+        type="button"
+        class="chrome-menu-btn"
+        id="chapterDrawerToggle"
+        aria-expanded="false"
+        aria-controls="chapterDrawer"
+      >
+        <span>Contents</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2.5 5H13.5M2.5 8.5H13.5M2.5 12H9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Table of Contents Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <nav class="chapter-drawer" id="chapterDrawer" aria-label="Term chapters index" hidden>
+    <div class="chapter-drawer__header">
+      <div>
+        <p class="eyebrow">September – November 2026</p>
+        <h2 class="chapter-drawer__title">Edition Contents</h2>
+      </div>
+      <button type="button" class="drawer-close" id="chapterDrawerClose" aria-label="Close contents">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+    <div class="chapter-drawer__quick">
+      <a href="#hero" class="drawer-quick-link" data-drawer-anchor>Opening Cover</a>
+      <a href="#schedule-ribbon" class="drawer-quick-link" data-drawer-anchor>Term Schedule</a>
+      <a href="#closing" class="drawer-quick-link" data-drawer-anchor>Closing Gratitude</a>
+    </div>
+    <ol class="chapter-drawer__list" id="drawerChapterList"></ol>
+  </nav>
+
+  <!-- Desktop Side Chapter Rail -->
+  <aside class="side-rail" aria-label="Chapter progress indicator">
+    <ol class="side-rail__list" id="sideRailList"></ol>
+  </aside>
+
+  <main id="mainContent">
+    <!-- Opening / Hero Cover Experience -->
+    <section class="hero" id="hero" data-chapter-index="00" data-chapter-title="Term Chronicle">
+      <div class="hero__layout">
+        <div class="hero__editorial">
+          <div class="hero__logo-wrap hero-anim hero-anim--logo">
+            <img
+              src="assets/logo.png"
+              alt="Dew of Hermon Montessori School official crest"
+              class="hero__logo"
+              width="450"
+              height="150"
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+
+          <div class="hero__masthead hero-anim hero-anim--meta">
+            <span class="hero__rule" aria-hidden="true"></span>
+            <p class="hero__school">DEW OF HERMON MONTESSORI SCHOOL</p>
+          </div>
+
+          <h1 class="hero__title hero-anim hero-anim--title">TERM ACTIVITIES &amp; PICTORIAL EXCERPTS</h1>
+          <p class="hero__term hero-anim hero-anim--term">SEPTEMBER – NOVEMBER 2026</p>
+
+          <p class="hero__intro hero-anim hero-anim--intro" id="heroIntro">
+            An interactive digital chronicle of our academic, cultural, and co-curricular life—celebrating
+            students as they return to learn, honor heritage, practice entrepreneurship, champion healthy
+            living, grow in responsibility, and thrive across every club.
+          </p>
+
+          <div class="hero__actions hero-anim hero-anim--cta">
+            <a href="#schedule-ribbon" class="btn-explore" id="exploreTermBtn">
+              <span>Explore the Experience</span>
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M9 3.75V14.25M9 14.25L13.5 9.75M9 14.25L4.5 9.75" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <span class="hero__meta-count">8 Chapters &middot; 6 Co-Curricular Clubs</span>
+          </div>
+        </div>
+
+        <figure class="hero__visual hero-anim hero-anim--photo">
+          <div class="hero__frame">
+            <img
+              src="photos/Independence/Independence%20Day_03.jpeg"
+              alt="Dew of Hermon Montessori School students dressed in red and white traditional attire with coral beads during Independence Day celebrations"
+              width="1080"
+              height="810"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="hero__caption">
+            <span class="hero__caption-tag">Cover Feature</span>
+            <span>Independence Day Celebration — 2 October 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Schedule Overview Ribbon -->
+    <section class="schedule-ribbon" id="schedule-ribbon" aria-label="Term schedule overview">
+      <div class="container">
+        <div class="schedule-ribbon__head">
+          <p class="eyebrow">Schedule Overview</p>
+          <h2 class="schedule-ribbon__heading">Eight Moments Shaping the Term</h2>
+        </div>
+        <div class="schedule-strip" id="scheduleStrip" role="list"></div>
+      </div>
+    </section>
+
+    <!-- Eight Interactive Event Chapters (Injected from authoritative data.js) -->
+    <div id="chaptersContainer"></div>
+
+    <!-- Closing Experience -->
+    <section
+      class="closing"
+      id="closing"
+      data-chapter-index="08"
+      data-chapter-title="Closing Gratitude"
+      aria-labelledby="closingTitle"
+    >
+      <div class="container">
+        <div class="closing__layout">
+          <div class="closing__editorial reveal">
+            <img
+              src="assets/logo.png"
+              alt="Dew of Hermon Montessori School official crest"
+              class="closing__logo"
+              width="450"
+              height="150"
+              loading="lazy"
+              decoding="async"
+            />
+            <p class="eyebrow" id="closingEyebrow">End of Term Gratitude</p>
+            <h2 class="closing__title" id="closingTitle">With Heartfelt Thanks to Our School Community</h2>
+            <p class="closing__lead" id="closingMessage"></p>
+
+            <dl class="closing__tributes" id="closingTributes"></dl>
+          </div>
+
+          <figure class="closing__visual reveal">
+            <div class="closing__frame">
+              <img
+                id="closingImg"
+                src="photos/Responsibility/Responsibility_3.jpeg"
+                alt="Dew of Hermon Montessori School pupils, parents, and educators gathered together outdoors on the courtyard turf"
+                width="2560"
+                height="1920"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="closing__caption">
+              Together as one Dew of Hermon Montessori School community — September – November 2026
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <img
+          src="assets/logo.png"
+          alt="Dew of Hermon Montessori School logo"
+          class="site-footer__logo"
+          width="450"
+          height="150"
+          loading="lazy"
+          decoding="async"
+        />
+        <div>
+          <p class="eyebrow">Dew of Hermon Montessori School</p>
+          <h2 class="site-footer__title">Term Activities &amp; Pictorial Excerpts</h2>
+          <p class="site-footer__subtitle">
+            Official Chronicle of Academic, Cultural, and Extracurricular Events &middot; September – November 2026
+          </p>
+        </div>
+      </div>
+      <div class="site-footer__actions">
+        <a href="#hero" class="footer-top-link">
+          <span>Return to Opening</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for inspecting active photography -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox__backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox__panel">
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close enlarged photograph">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+          <path d="M5.5 5.5L16.5 16.5M16.5 5.5L5.5 16.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous photograph">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <figure class="lightbox__figure">
+          <img id="lightboxImg" src="" alt="" />
+        </figure>
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next photograph">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox__meta">
+        <p class="lightbox__chapter" id="lightboxChapter"></p>
+        <p class="lightbox__caption" id="lightboxCaption"></p>
+        <p class="lightbox__counter" id="lightboxCounter"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/carousel.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

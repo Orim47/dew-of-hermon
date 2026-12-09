@@ -1,0 +1,738 @@
+/**
+ * Authoritative content and photography catalog for
+ * Dew of Hermon Montessori School — Term Activities & Pictorial Excerpts
+ * (September – November 2026)
+ *
+ * Event titles, dates, focus areas, club summaries, and descriptions match
+ * "School Activities & Event Captions (2).pdf".
+ * All 65 photographs in photos/ are preserved in their original folders.
+ */
+window.TERM_DATA = {
+  schoolName: "Dew of Hermon Montessori School",
+  publicationTitle: "Term Activities & Pictorial Excerpts",
+  termPeriod: "September – November 2026",
+  logoSrc: "assets/logo.png",
+  hero: {
+    photo: {
+      src: "photos/Independence/Independence Day_03.jpeg",
+      w: 1080,
+      h: 810,
+      alt: "Dew of Hermon Montessori School students dressed in red and white traditional attire with coral beads during Independence Day celebrations",
+      captionTag: "Cover Feature",
+      captionText: "Independence Day Celebration — 2 October 2026"
+    },
+    intro:
+      "An interactive digital chronicle of our academic, cultural, and co-curricular life—celebrating students as they return to learn, honor heritage, practice entrepreneurship, champion healthy living, grow in responsibility, and thrive across every club."
+  },
+  closing: {
+    eyebrow: "End of Term Gratitude",
+    title: "With Heartfelt Thanks to Our School Community",
+    message:
+      "As we conclude an inspiring term of discovery from September to November 2026, we extend our warmest appreciation to everyone who made every milestone possible.",
+    photo: {
+      src: "photos/Responsibility/Responsibility_3.jpeg",
+      w: 2560,
+      h: 1920,
+      alt: "Dew of Hermon Montessori School pupils, parents, and educators gathered together outdoors on the courtyard turf"
+    },
+    appreciations: [
+      {
+        group: "Our Pupils",
+        note: "For your curiosity, courage, joyful energy, and willingness to explore every classroom and club activity."
+      },
+      {
+        group: "Our Parents",
+        note: "For your steadfast partnership, generous presence during circle time and grading days, and daily encouragement."
+      },
+      {
+        group: "Our Teachers & Coaches",
+        note: "For nurturing each child with patience, Montessori guidance, creativity, and care every single day."
+      },
+      {
+        group: "The School Community",
+        note: "For standing together in warmth, shared purpose, and pride in Dew of Hermon Montessori School."
+      }
+    ]
+  },
+  chapters: [
+    {
+      id: "school-resumption",
+      index: "01",
+      title: "School Resumption",
+      shortTitle: "School Resumption",
+      date: "16 September 2026",
+      focusArea: "Academic Onboarding & Exploration",
+      theme: "ivory",
+      layout: "folio",
+      description:
+        "Pictorial excerpts capture students returning to school for the new term, prepared to explore their learning environment, reconnect with peers, and engage in upcoming classroom discoveries.",
+      photos: [
+        {
+          src: "photos/Sept_16/First Day_1.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 24%",
+          tag: "16 September 2026",
+          caption: "Students arriving with backpacks ready in front of the Welcome Back to School display."
+        },
+        {
+          src: "photos/Sept_16/First Day_4.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 24%",
+          tag: "New Term",
+          caption: "Young learners posing together beside the handcrafted classroom tree on resumption morning."
+        },
+        {
+          src: "photos/Sept_16/First Day_3.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 24%",
+          tag: "Peer Reconnection",
+          caption: "Classmates reconnecting outdoors as the September term begins."
+        },
+        {
+          src: "photos/Sept_16/First Day_2.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 24%",
+          tag: "First Day",
+          caption: "An early years student standing proudly beneath the Welcome Back to School banner."
+        }
+      ]
+    },
+    {
+      id: "preschool-ambassadors",
+      index: "02",
+      title: "Dew of Hermon Montessori School Preschool Ambassadors",
+      shortTitle: "Preschool Ambassadors Showcase",
+      date: "Ongoing Feature",
+      focusArea: "Early Years Representation",
+      badgeNote: "Feature Highlight",
+      callout:
+        "\"These young learners serve as the welcoming face of the preschool section, embodying the warmth and curiosity of the early years program.\"",
+      theme: "cream",
+      layout: "split",
+      description:
+        "A dedicated showcase featuring the Preschool Ambassadors of Dew of Hermon Montessori School. These young learners serve as the welcoming face of the preschool section, embodying the warmth and curiosity of the early years program.",
+      photos: [
+        {
+          src: "photos/Ambassador/Ambassador.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 20%",
+          tag: "Feature Highlight",
+          caption: "Preschool Ambassadors smiling together in their yellow and white Montessori polo uniforms."
+        },
+        {
+          src: "photos/Ambassador/Ambassador_2.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 22%",
+          tag: "Early Years",
+          caption: "Early years ambassadors representing the school's house colors in an outdoor courtyard portrait."
+        }
+      ]
+    },
+    {
+      id: "independence-day",
+      index: "03",
+      title: "Independence Day Celebration",
+      shortTitle: "Independence Day Celebration",
+      date: "2 October 2026",
+      focusArea: "Cultural Diversity & National Unity",
+      theme: "soft-white",
+      layout: "duet",
+      description:
+        "Pictorial highlights showcase students dressed in traditional attire representing Nigeria's diverse cultures. The celebration honors cultural heritage and signifies unity—reflecting the principle that although students come from varied backgrounds, they stand together as one unified school community.",
+      photos: [
+        {
+          src: "photos/Independence/Independence Day_03.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "Cultural Heritage",
+          caption: "Students in regal red, white, and purple traditional attire adorned with coral beads and Nigerian flags."
+        },
+        {
+          src: "photos/Independence/Independence Day_02.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "Unified Community",
+          caption: "Educators and students gathered together beneath the patterned cultural pavilion waving green-white-green flags."
+        },
+        {
+          src: "photos/Independence/Independence Day_01.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "2 October 2026",
+          caption: "Learners seated on woven mats celebrating Nigeria's diverse traditional dress and shared community."
+        }
+      ]
+    },
+    {
+      id: "eko-edu-day",
+      index: "04",
+      title: "Eko Edu Day: Entrepreneurship Skills",
+      shortTitle: "Eko Edu Day: Entrepreneurship",
+      date: "12 October 2026",
+      focusArea: "Practical Commerce & Financial Literacy",
+      theme: "ivory",
+      layout: "index",
+      description:
+        "This interactive event equips students with practical entrepreneurship skills through hands-on buying and selling exercises. Students display their crafts, present their products, and manage transactions, cultivating foundational business acumen and a sound financial mindset.",
+      photos: [
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_1.jpeg",
+          w: 1920,
+          h: 2560,
+          focal: "center 22%",
+          tag: "Hands-On Commerce",
+          caption: "Young entrepreneurs managing customer purchases and naira notes at their market tables."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_5.jpeg",
+          w: 720,
+          h: 1280,
+          focal: "center 24%",
+          tag: "Managing Transactions",
+          caption: "A student vendor completing a sale with a visitor during the outdoor Eko Edu Day market."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_2.jpeg",
+          w: 960,
+          h: 1280,
+          focal: "center 22%",
+          tag: "Product Presentation",
+          caption: "Students presenting neatly priced snacks and household goods at their labeled stall."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship 3.jpeg",
+          w: 720,
+          h: 1280,
+          focal: "center 18%",
+          tag: "Financial Mindset",
+          caption: "A student serving cupcakes and counting proceeds beside his wooden savings box."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_4.jpeg",
+          w: 960,
+          h: 1280,
+          focal: "center 22%",
+          tag: "Craft Display",
+          caption: "Showcasing handcrafted fashion accessories and beaded items for classmates and parents."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_6.jpeg",
+          w: 1026,
+          h: 1280,
+          focal: "center 22%",
+          tag: "12 October 2026",
+          caption: "Running an ice-cream stand with chilled coolers and hand-lettered signage."
+        },
+        {
+          src: "photos/Entrepreneurship/Enterpreneurship_7.jpeg",
+          w: 540,
+          h: 1204,
+          focal: "center 24%",
+          tag: "Event Showcase",
+          caption: "Students presenting lively performances on the courtyard turf during Eko Edu Day."
+        }
+      ]
+    },
+    {
+      id: "world-food-day",
+      index: "05",
+      title: "World Food Day / Eating Healthy",
+      shortTitle: "World Food Day / Eating Healthy",
+      date: "16 October 2026",
+      focusArea: "Nutrition & Food Hygiene Education",
+      theme: "cream",
+      layout: "spotlight",
+      description:
+        "Featuring a vibrant display of assorted fruits, this observance commemorates World Food Day while emphasizing the importance of balanced nutrition. Activities educate students on healthy eating habits and proper food hygiene.",
+      photos: [
+        {
+          src: "photos/Healthy/Healthy_1.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 25%",
+          tag: "Assorted Fruits Display",
+          caption: "Students gathered around color-sorted displays of fresh fruits and vegetables."
+        },
+        {
+          src: "photos/Healthy/Healthy_2.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "Balanced Nutrition",
+          caption: "Orange house learners showcasing pineapples, citrus, grapes, cucumbers, and apples."
+        },
+        {
+          src: "photos/Healthy/Healthy_4.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "Healthy Habits",
+          caption: "Green house students seated in front of the harvest fruit table."
+        },
+        {
+          src: "photos/Healthy/Healthy_5.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 24%",
+          tag: "16 October 2026",
+          caption: "Yellow house students celebrating World Food Day beside baskets of fresh produce."
+        },
+        {
+          src: "photos/Healthy/Healthy_6.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 22%",
+          tag: "Wellness Champions",
+          caption: "Students holding 'Better Eater, Better Learner' balanced-meal placards."
+        },
+        {
+          src: "photos/Healthy/Healthy_3.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 20%",
+          tag: "Nutrition Education",
+          caption: "Wellness educators presenting the School Nutrition Playbook to guide healthy school choices."
+        },
+        {
+          src: "photos/Healthy/Healthy_7.jpeg",
+          w: 1280,
+          h: 960,
+          focal: "center 20%",
+          tag: "Food Hygiene",
+          caption: "Educators demonstrating hygienic food handling with gloves and aprons before student tasting."
+        },
+        {
+          src: "photos/Healthy/Healthy_9.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 22%",
+          tag: "Tasting Session",
+          caption: "Students wearing hairnets, gloves, and aprons while enjoying freshly prepared healthy parfaits."
+        },
+        {
+          src: "photos/Healthy/Healthy_8.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center 20%",
+          tag: "Community Partnership",
+          caption: "School leadership and visiting nutrition coaches smiling together at the World Food Day observance."
+        }
+      ]
+    },
+    {
+      id: "parents-circle-time",
+      index: "06",
+      title: "Parents Handle Circle Time: Taking Responsibility",
+      shortTitle: "Parents Handle Circle Time",
+      date: "13 November 2026",
+      focusArea: "Responsibility & Character Development",
+      theme: "charcoal",
+      layout: "folio",
+      description:
+        "Pictorial excerpts document a collaborative session where parents join students to lead interactive circle time. Guided discussions and group activities teach learners how to take personal responsibility, practice positive behavior, and grow into conscientious students.",
+      photos: [
+        {
+          src: "photos/Responsibility/Responsibility_3.jpeg",
+          w: 2560,
+          h: 1920,
+          focal: "center 26%",
+          tag: "Interactive Circle Time",
+          caption: "Parents seated with the full school community on the turf for an engaging discussion on responsibility."
+        },
+        {
+          src: "photos/Responsibility/Responsibility_1.jpeg",
+          w: 1920,
+          h: 2560,
+          focal: "center 22%",
+          tag: "Parent-Led Guidance",
+          caption: "A parent facilitator sharing a warm moment with a student during outdoor group activities."
+        },
+        {
+          src: "photos/Responsibility/Responsibility_5.jpeg",
+          w: 1920,
+          h: 2560,
+          focal: "center 24%",
+          tag: "Guided Discussion",
+          caption: "Students listening attentively indoors as a parent leads a conversation on conscientious behavior."
+        },
+        {
+          src: "photos/Responsibility/Responsibility_4.jpeg",
+          w: 1080,
+          h: 1080,
+          focal: "center 22%",
+          tag: "13 November 2026",
+          caption: "Parents and students standing together after the collaborative Responsibility Circle Time session."
+        },
+        {
+          src: "photos/Responsibility/Responsibility_2.jpeg",
+          w: 1020,
+          h: 765,
+          focal: "center 24%",
+          tag: "Character Development",
+          caption: "House groups posing with participating parents in celebration of shared school values."
+        }
+      ]
+    },
+    {
+      id: "taekwondo-upgrading",
+      index: "07",
+      title: "Taekwondo Upgrading Program",
+      shortTitle: "Taekwondo Upgrading Program",
+      date: "23 November 2026",
+      focusArea: "Martial Arts Progression & Self-Defense",
+      theme: "ivory",
+      layout: "widescreen",
+      description:
+        "This grading program recognizes students who have demonstrated dedication in their martial arts training and earned advancement to the next rank. The curriculum fosters discipline, situational vigilance, and practical self-defense skills.",
+      photos: [
+        {
+          src: "photos/Taekwondo/Taekwondo_5.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 20%",
+          tag: "Rank Promotion",
+          caption: "An instructor tying a newly earned yellow belt around a student's waist as parents applaud."
+        },
+        {
+          src: "photos/Taekwondo/Taekwondo_8.jpeg",
+          w: 2560,
+          h: 1920,
+          focal: "center 22%",
+          tag: "23 November 2026",
+          caption: "Proud parents standing behind students holding official Certificate of Achievement awards."
+        },
+        {
+          src: "photos/Taekwondo/Taekwondo_9.jpeg",
+          w: 2560,
+          h: 1920,
+          focal: "center 22%",
+          tag: "Next Rank Earned",
+          caption: "Yellow and blue belt recipients photographed with coaches and families after grading."
+        },
+        {
+          src: "photos/Taekwondo/Taekwondo_6.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 22%",
+          tag: "Discipline & Focus",
+          caption: "Graduating martial arts students lined up with their instructors and rank certificates."
+        },
+        {
+          src: "photos/Taekwondo/Taekwondo_7.jpeg",
+          w: 1080,
+          h: 810,
+          focal: "center 22%",
+          tag: "Achievement",
+          caption: "Students displaying their newly awarded yellow and blue belt certificates."
+        }
+      ]
+    },
+    {
+      id: "co-curricular-clubs",
+      index: "08",
+      title: "Swimming & Co-Curricular Club Activities",
+      shortTitle: "Swimming & Co-Curricular Clubs",
+      date: "Term-Long",
+      focusArea: "Holistic Skill & Creative Development",
+      badgeNote: "Ongoing Term Activities",
+      theme: "cream",
+      layout: "clubs",
+      description:
+        "Photographs highlight students actively participating in swimming sessions alongside a wide range of enriching co-curricular clubs designed to nurture physical agility, creativity, and strategic thinking:",
+      clubs: [
+        {
+          id: "swimming",
+          name: "Swimming",
+          description: "Water confidence, stroke technique, and physical fitness.",
+          photos: [
+            {
+              src: "photos/Swimming/Swimming_03.jpeg",
+              w: 1080,
+              h: 838,
+              focal: "center 48%",
+              cropScale: 1.12,
+              tag: "Swimming",
+              caption: "Students building water confidence together in the pool under close instructor supervision."
+            },
+            {
+              src: "photos/Swimming/Swimming_02.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 22%",
+              tag: "Swimming",
+              caption: "Guided kickboard stroke practice focusing on balance, breathing, and technique."
+            },
+            {
+              src: "photos/Swimming/Swimming_01.jpeg",
+              w: 1080,
+              h: 810,
+              focal: "center 24%",
+              tag: "Swimming",
+              caption: "Learners in swim caps, goggles, and floatation gear preparing for their pool session."
+            }
+          ]
+        },
+        {
+          id: "cookery",
+          name: "Cookery",
+          description: "Culinary basics, kitchen safety, and meal preparation.",
+          photos: [
+            {
+              src: "photos/Cookery/Cookery_2.jpeg",
+              w: 810,
+              h: 1080,
+              focal: "center 20%",
+              tag: "Cookery",
+              caption: "Young chefs in aprons and chef hats proudly presenting freshly prepared potato crisps."
+            },
+            {
+              src: "photos/Cookery/Cookery_1.jpeg",
+              w: 810,
+              h: 1080,
+              focal: "center 20%",
+              tag: "Cookery",
+              caption: "Practicing careful peeling and safe utensil handling during meal preparation."
+            },
+            {
+              src: "photos/Cookery/Cookery_3.jpeg",
+              w: 810,
+              h: 1080,
+              focal: "center 20%",
+              tag: "Cookery",
+              caption: "Using protective gloves and safe kitchen techniques in the practical cookery studio."
+            }
+          ]
+        },
+        {
+          id: "taekwondo-club",
+          name: "Taekwondo",
+          description: "Martial arts discipline, coordination, and self-defense.",
+          photos: [
+            {
+              src: "photos/Taekwondo/Taekwondo_3.jpeg",
+              w: 1020,
+              h: 768,
+              focal: "center 24%",
+              tag: "Taekwondo",
+              caption: "Students bowing respectfully to begin a protective sparring drill on the turf."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_4.jpeg",
+              w: 960,
+              h: 540,
+              focal: "center 20%",
+              tag: "Taekwondo",
+              caption: "Coordinated footwork and stance practice supervised by the Taekwondo coach."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_1.jpeg",
+              w: 960,
+              h: 540,
+              focal: "center 20%",
+              tag: "Taekwondo",
+              caption: "Practicing situational vigilance and defensive positioning in protective gear."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_2.jpeg",
+              w: 960,
+              h: 540,
+              focal: "center 22%",
+              tag: "Taekwondo",
+              caption: "White-belt learners practicing synchronized punches and balance in class."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_10.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Students joining hands in a semicircle during an indoor movement session."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_11.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Learners practicing posture, alignment, and group coordination indoors."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_12.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Smiling students gathered in a semicircle with their instructor."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_13.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Group rehearsal moment captured during indoor co-curricular practice."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_14.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Students holding hands in balanced formation with their instructor."
+            },
+            {
+              src: "photos/Taekwondo/Taekwondo_15.jpeg",
+              w: 1040,
+              h: 780,
+              focal: "center 24%",
+              tag: "Taekwondo Folder",
+              caption: "Ensemble movement and poise during indoor studio time."
+            }
+          ]
+        },
+        {
+          id: "ballet",
+          name: "Ballet",
+          description: "Classical movement, posture, balance, and artistic expression.",
+          photos: [
+            {
+              src: "photos/Ballet/Ballet_1.jpeg",
+              w: 1280,
+              h: 960,
+              focal: "center 24%",
+              tag: "Ballet",
+              caption: "Young ballerinas in pink tutus practicing classical posture and alignment in the studio."
+            }
+          ]
+        },
+        {
+          id: "chess",
+          name: "Chess",
+          description: "Strategic planning, critical thinking, and concentration.",
+          photos: [
+            {
+              src: "photos/Chess/Chess_4.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Chess",
+              caption: "Students setting up chessboards and studying opening positions across the classroom tables."
+            },
+            {
+              src: "photos/Chess/Chess_5.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Chess",
+              caption: "Deep concentration as peers analyze moves and plan ahead."
+            },
+            {
+              src: "photos/Chess/Chess_6.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Chess",
+              caption: "Early years learners arranging pieces and learning board coordinates."
+            },
+            {
+              src: "photos/Chess/Chess_1.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 24%",
+              tag: "Chess",
+              caption: "Instructor guiding students through piece movement and board strategy."
+            },
+            {
+              src: "photos/Chess/Chess_2.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Chess",
+              caption: "Collaborative gameplay fostering patience and critical thinking."
+            },
+            {
+              src: "photos/Chess/Chess_3.jpeg",
+              w: 1080,
+              h: 810,
+              focal: "center 24%",
+              tag: "Chess Folder",
+              caption: "Students gathered outdoors on the courtyard turf in co-curricular swim attire."
+            }
+          ]
+        },
+        {
+          id: "arts-crafts",
+          name: "Arts & Crafts",
+          description: "Creative design, fine motor skills, and visual artistry.",
+          photos: [
+            {
+              src: "photos/Craft/Craft_1.jpeg",
+              w: 960,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Students proudly displaying their vibrant hand-painted floral artworks."
+            },
+            {
+              src: "photos/Craft/Craft_2.jpeg",
+              w: 576,
+              h: 1280,
+              focal: "center 22%",
+              tag: "Arts & Crafts",
+              caption: "Careful brushwork and color mixing during a floral painting studio session."
+            },
+            {
+              src: "photos/Craft/Craft_.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Assembling a three-dimensional paper prism to develop fine motor precision."
+            },
+            {
+              src: "photos/Craft/Craft_4.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Focused paper folding and gluing in the Montessori craft workspace."
+            },
+            {
+              src: "photos/Craft/Craft_5.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Finishing the geometric top flaps of a handcrafted paper vessel."
+            },
+            {
+              src: "photos/Craft/Craft_6.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Early years craftsmanship combining tactile construction and patience."
+            },
+            {
+              src: "photos/Craft/Craft_7.jpeg",
+              w: 720,
+              h: 1280,
+              focal: "center 20%",
+              tag: "Arts & Crafts",
+              caption: "Bringing three-dimensional shapes together through guided creative design."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+};
