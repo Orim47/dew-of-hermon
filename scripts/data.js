@@ -1,7 +1,7 @@
 /**
  * Authoritative content and photography catalog for
  * Dew of Hermon Montessori School — Term Activities & Pictorial Excerpts
- * (September – November 2026)
+ * (September – December 2026)
  *
  * Event titles, dates, focus areas, club summaries, and descriptions match
  * "School Activities & Event Captions (2).pdf".
@@ -10,7 +10,7 @@
 window.TERM_DATA = {
   schoolName: "Dew of Hermon Montessori School",
   publicationTitle: "Term Activities & Pictorial Excerpts",
-  termPeriod: "September – November 2026",
+  termPeriod: "September – December 2026",
   logoSrc: "assets/logo.png",
   hero: {
     photo: {
@@ -28,7 +28,7 @@ window.TERM_DATA = {
     eyebrow: "End of Term Gratitude",
     title: "With Heartfelt Thanks to Our School Community",
     message:
-      "As we conclude an inspiring term of discovery from September to November 2026, we extend our warmest appreciation to everyone who made every milestone possible.",
+      "As we conclude an inspiring term of discovery from September to December 2026, we extend our warmest appreciation to everyone who made every milestone possible.",
     photo: {
       src: "photos/Responsibility/Responsibility_3.jpeg",
       w: 2560,
@@ -65,7 +65,7 @@ window.TERM_DATA = {
       theme: "ivory",
       layout: "folio",
       description:
-        "Pictorial excerpts capture students returning to school for the new term, prepared to explore their learning environment, reconnect with peers, and engage in upcoming classroom discoveries.",
+        "Pictorial excerpts capture showing excitement to be back in school.",
       photos: [
         {
           src: "photos/Sept_16/First Day_1.jpeg",
@@ -73,7 +73,7 @@ window.TERM_DATA = {
           h: 1080,
           focal: "center 24%",
           tag: "16 September 2026",
-          caption: "Students arriving with backpacks ready in front of the Welcome Back to School display."
+          caption: "Students arrival and excitement for the new term."
         },
         {
           src: "photos/Sept_16/First Day_4.jpeg",
@@ -81,7 +81,7 @@ window.TERM_DATA = {
           h: 1080,
           focal: "center 24%",
           tag: "New Term",
-          caption: "Young learners posing together beside the handcrafted classroom tree on resumption morning."
+          caption: "Welcoming students to a new term."
         },
         {
           src: "photos/Sept_16/First Day_3.jpeg",
@@ -122,7 +122,7 @@ window.TERM_DATA = {
           h: 810,
           focal: "center 20%",
           tag: "Feature Highlight",
-          caption: "Preschool Ambassadors smiling together in their yellow and white Montessori polo uniforms."
+          caption: "A beautiful picture display of our beautiful ambassadors."
         },
         {
           src: "photos/Ambassador/Ambassador_2.jpeg",
@@ -130,7 +130,7 @@ window.TERM_DATA = {
           h: 810,
           focal: "center 22%",
           tag: "Early Years",
-          caption: "Early years ambassadors representing the school's house colors in an outdoor courtyard portrait."
+          caption: "Our ambassadors for the pre-school."
         }
       ]
     },
@@ -260,7 +260,7 @@ window.TERM_DATA = {
           h: 810,
           focal: "center 25%",
           tag: "Assorted Fruits Display",
-          caption: "Students gathered around color-sorted displays of fresh fruits and vegetables."
+          caption: "Students showcasing different fruits in celebration of world food day."
         },
         {
           src: "photos/Healthy/Healthy_2.jpeg",
@@ -292,7 +292,7 @@ window.TERM_DATA = {
           h: 1080,
           focal: "center 22%",
           tag: "Wellness Champions",
-          caption: "Students holding 'Better Eater, Better Learner' balanced-meal placards."
+          caption: "Students holding up the wellness banner to promote healthy eating."
         },
         {
           src: "photos/Healthy/Healthy_3.jpeg",
