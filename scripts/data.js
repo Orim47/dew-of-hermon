@@ -658,7 +658,7 @@ window.TERM_DATA = {
               focal: "center 20%",
               tag: "Chess",
               caption: "Collaborative gameplay fostering patience and critical thinking."
-            },
+            }
           ]
         },
         {
