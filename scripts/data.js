@@ -659,14 +659,6 @@ window.TERM_DATA = {
               tag: "Chess",
               caption: "Collaborative gameplay fostering patience and critical thinking."
             },
-            {
-              src: "photos/Chess/Chess_3.jpeg",
-              w: 1080,
-              h: 810,
-              focal: "center 24%",
-              tag: "Chess Folder",
-              caption: "Students gathered outdoors on the courtyard turf in co-curricular swim attire."
-            }
           ]
         },
         {
