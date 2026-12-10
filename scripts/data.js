@@ -548,54 +548,6 @@ window.TERM_DATA = {
               focal: "center 22%",
               tag: "Taekwondo",
               caption: "White-belt learners practicing synchronized punches and balance in class."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_10.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Students joining hands in a semicircle during an indoor movement session."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_11.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Learners practicing posture, alignment, and group coordination indoors."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_12.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Smiling students gathered in a semicircle with their instructor."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_13.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Group rehearsal moment captured during indoor co-curricular practice."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_14.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Students holding hands in balanced formation with their instructor."
-            },
-            {
-              src: "photos/Taekwondo/Taekwondo_15.jpeg",
-              w: 1040,
-              h: 780,
-              focal: "center 24%",
-              tag: "Taekwondo Folder",
-              caption: "Ensemble movement and poise during indoor studio time."
             }
           ]
         },
