@@ -479,15 +479,6 @@ window.TERM_DATA = {
               tag: "Swimming",
               caption: "Learners in swim caps, goggles, and floatation gear preparing for their pool session."
             }
-            },
-            {
-              src: "photos/Chess/Chess_3.jpeg",
-              w: 1080,
-              h: 810,
-              focal: "center 24%",
-              tag: "Swimming",
-              caption: "Students gathered outdoors on the courtyard turf in co-curricular swim attire."
-            }
           ]
         },
         {
