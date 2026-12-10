@@ -599,21 +599,74 @@ window.TERM_DATA = {
             }
           ]
         },
-        {
-          id: "ballet",
-          name: "Ballet",
-          description: "Classical movement, posture, balance, and artistic expression.",
-          photos: [
-            {
-              src: "photos/Ballet/Ballet_1.jpeg",
-              w: 1280,
-              h: 960,
-              focal: "center 24%",
-              tag: "Ballet",
-              caption: "Young ballerinas in pink tutus practicing classical posture and alignment in the studio."
-            }
-          ]
-        },
+        
+{
+  id: "ballet",
+  name: "Ballet",
+  description: "Classical movement, posture, balance, and artistic expression.",
+  photos: [
+    {
+      src: "photos/Ballet/Ballet_1.jpeg",
+      w: 1280,
+      h: 960,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Young ballerinas in pink tutus practicing classical posture and alignment in the studio."
+    },
+
+    // NOTE: These ballet photographs are physically stored in the
+    // Taekwondo folder. Keep the Taekwondo paths unchanged here
+    // because these files belong to the Ballet gallery.
+    {
+      src: "photos/Taekwondo/Taekwondo_10.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Students joining hands in a semicircle during an indoor ballet session."
+    },
+    {
+      src: "photos/Taekwondo/Taekwondo_11.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Learners practicing ballet posture, alignment, and group coordination indoors."
+    },
+    {
+      src: "photos/Taekwondo/Taekwondo_12.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Smiling students gathered in a semicircle with their ballet instructor."
+    },
+    {
+      src: "photos/Taekwondo/Taekwondo_13.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Students rehearsing together during indoor ballet practice."
+    },
+    {
+      src: "photos/Taekwondo/Taekwondo_14.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Students holding hands in balanced formation during ballet practice."
+    },
+    {
+      src: "photos/Taekwondo/Taekwondo_15.jpeg",
+      w: 1040,
+      h: 780,
+      focal: "center 24%",
+      tag: "Ballet",
+      caption: "Students demonstrating ensemble movement and poise during indoor ballet practice."
+    }
+  ]
+},
         {
           id: "chess",
           name: "Chess",
