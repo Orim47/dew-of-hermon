@@ -436,6 +436,156 @@ window.TERM_DATA = {
         }
       ]
     },
+
+
+{
+  id: "christmas-class-party",
+  index: "08",
+  title: "Christmas Class Party",
+  shortTitle: "Christmas Class Party",
+  date: "10 December 2026",
+  focusArea: "Christmas Celebration & Shared Memories",
+  theme: "cream",
+  layout: "folio",
+  description:
+    "Our students embraced the joy and excitement of the Christmas season at our Christmas Class Party. It was a delightful day filled with laughter, games, fun activities and memorable moments as the children celebrated together in a cheerful festive atmosphere. Here are some pictorial highlights of our students making beautiful memories and enjoying the magic of the season.",
+  photos: [
+    {
+      src: "photos/Christmas_Class/Christmas clas 1.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Class Party",
+      caption: "A special memory from our Christmas Class Party."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 2.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Celebration",
+      caption: "Sharing the joy and excitement of the Christmas season."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 3.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Festive Memories",
+      caption: "Beautiful moments from our festive celebration."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 4.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Fun",
+      caption: "Making wonderful memories together."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 5.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Togetherness",
+      caption: "Celebrating friendship and togetherness."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 6.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Memories",
+      caption: "A joyful moment from our class party."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 7.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Festive Moments",
+      caption: "Enjoying the magic of the Christmas season."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 8.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Celebration",
+      caption: "A memorable moment shared by our students."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 9.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Joy",
+      caption: "Smiles and happy memories from our celebration."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 10.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Class Party",
+      caption: "Capturing the excitement of our Christmas party."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 11.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Festive Fun",
+      caption: "A lovely moment from our festive gathering."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 12.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Shared Memories",
+      caption: "Creating memories to treasure."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 13.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Celebration",
+      caption: "The children enjoying their Christmas celebration."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 14.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Joy",
+      caption: "A beautiful highlight from the day's activities."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 15.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Happy Moments",
+      caption: "Celebrating the season with joy and laughter."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 16.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Festive Memories",
+      caption: "Another special memory from our class party."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 17.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Togetherness",
+      caption: "Wonderful memories made together."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 18.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Fun",
+      caption: "Sharing in the excitement of the celebration."
+    },
+    {
+      src: "photos/Christmas_Class/Christmas clas 19.jpeg",
+      w: 810, h: 1080,
+      focal: "center",
+      tag: "Christmas Memories",
+      caption: "A joyful highlight of our Christmas Class Party."
+    }
+  ]
+},
+
     {
       id: "co-curricular-clubs",
       index: "08",
