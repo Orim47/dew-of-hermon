@@ -2190,6 +2190,7 @@ button {
   animation-name: celebrationConfettiFall;
   animation-timing-function: ease-in;
   animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
 }
 
 @keyframes celebrationConfettiFall {
