@@ -880,7 +880,7 @@ window.TERM_DATA = {
           ]
         }
       ]
-    }
+    }, 
 
 
 {
