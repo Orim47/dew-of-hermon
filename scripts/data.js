@@ -879,6 +879,119 @@ window.TERM_DATA = {
             }
           ]
         }
+      
+      ]
+    },
+
+    {
+      id: "christmas-carol-party",
+      index: "10",
+      title: "Christmas Carol Party",
+      shortTitle: "Christmas Carol Party",
+      date: "11 December 2026",
+      focusArea: "Christmas Celebration & the True Meaning of Christmas",
+      badgeNote: "From Vanity to Jesus",
+      theme: "cream",
+      layout: "folio",
+      description:
+        "We brought the term to a beautiful close with our memorable Christmas Carol Party, themed 'From Vanity to Jesus.' The occasion featured inspiring presentations and wonderful performances by our students, beautifully capturing the true message and meaning of Christmas. We were also delighted to welcome our parents, whose presence and support made the celebration even more special. We are sincerely grateful to God for the success of the event and for a fruitful and successful term. Thank you to our parents, staff and students for making the occasion memorable. Wishing our entire school community a joyful Christmas celebration and a prosperous New Year!",
+      photos: [
+        {
+          src: "photos/Christmas_Carol/christmas ca1.heic",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Christmas Carol Party",
+          caption: "A special moment from our Christmas Carol celebration."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca2.heic",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "From Vanity to Jesus",
+          caption: "Celebrating the true meaning of Christmas."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca3.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Student Presentations",
+          caption: "Our students sharing inspiring presentations."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca4.heic",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Christmas Performances",
+          caption: "A memorable highlight from the students' performances."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca5.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Celebrating Together",
+          caption: "Sharing the joy of the Christmas season."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca6.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "School Community",
+          caption: "A beautiful gathering of our school community."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca7.heic",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Christmas Memories",
+          caption: "Capturing special memories from the celebration."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca8.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Parents & Families",
+          caption: "Grateful for the presence and support of our parents."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca9.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "A Joyful Celebration",
+          caption: "An occasion filled with joy and gratitude."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca10.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Christmas Celebration",
+          caption: "Beautiful moments shared by our school community."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca11.heic",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Christmas Memories",
+          caption: "Beautiful moments shared with parents, staff and students."
+        },
+        {
+          src: "photos/Christmas_Carol/christmas ca12.jpeg",
+          w: 810,
+          h: 1080,
+          focal: "center",
+          tag: "Thanksgiving",
+          caption: "Giving thanks for a fruitful and successful term."
+        }
       ]
     }
   ]
