@@ -429,6 +429,155 @@
     }
   }
 
+
+  /* ========================================================================
+     3B. CHRISTMAS CELEBRATION EXPERIENCE
+     ======================================================================== */
+
+  function initCelebration() {
+    const section = document.getElementById("celebration");
+    if (!section) return;
+
+    const eyebrow = section.querySelector(".celebration__eyebrow");
+    const title = section.querySelector(".celebration__title");
+    const confetti = section.querySelector(".celebration__confetti");
+    const thankyou = section.querySelector(".celebration__thankyou");
+    const languages = section.querySelector(".celebration__languages");
+    const words = Array.from(section.querySelectorAll(".celebration__word"));
+    const finalMessage = section.querySelector(".celebration__final");
+    const replay = section.querySelector("#celebrationReplay");
+
+    if (!eyebrow || !title || !confetti || !thankyou ||
+        !languages || !finalMessage || !replay || !words.length) return;
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    let hasPlayed = false;
+    let timers = [];
+
+    const hide = (element) => {
+      element.style.animation = "none";
+      element.style.transition = "none";
+      element.style.opacity = "0";
+      element.style.transform = "translateY(20px)";
+    };
+
+    const show = (element) => {
+      element.style.transition = reducedMotion
+        ? "none"
+        : "opacity 700ms ease, transform 700ms ease";
+
+      requestAnimationFrame(() => {
+        element.style.opacity = "1";
+        element.style.transform = "translateY(0)";
+      });
+    };
+
+    function reset() {
+      timers.forEach(clearTimeout);
+      timers = [];
+
+      [eyebrow, title, thankyou, languages, finalMessage, replay]
+        .forEach(hide);
+
+      words.forEach((word) => {
+        word.style.display = "none";
+        hide(word);
+      });
+
+      confetti.replaceChildren();
+    }
+
+    function schedule(callback, delay) {
+      timers.push(setTimeout(callback, delay));
+    }
+
+    function createConfetti() {
+      if (reducedMotion) return;
+
+      const colours = [
+        "#6AC335",
+        "#3B7D19",
+        "#F48000",
+        "#FDC800",
+        "#C86400",
+        "#E8A5A5"
+      ];
+
+      const fragment = document.createDocumentFragment();
+
+      for (let i = 0; i < 65; i++) {
+        const piece = document.createElement("span");
+
+        piece.className = "celebration__confetti-piece";
+        piece.style.left = `${Math.random() * 100}%`;
+        piece.style.backgroundColor =
+          colours[Math.floor(Math.random() * colours.length)];
+        piece.style.animationDuration = `${3 + Math.random() * 3}s`;
+        piece.style.animationDelay = `${Math.random() * 1.5}s`;
+        piece.style.width = `${5 + Math.random() * 7}px`;
+        piece.style.height = `${8 + Math.random() * 9}px`;
+
+        fragment.appendChild(piece);
+      }
+
+      confetti.replaceChildren(fragment);
+    }
+
+    function playCelebration() {
+      reset();
+      hasPlayed = true;
+
+      schedule(() => show(eyebrow), 200);
+      schedule(() => show(title), 450);
+      schedule(createConfetti, 900);
+      schedule(() => show(thankyou), 1700);
+
+      let delay = 2700;
+
+      words.forEach((word) => {
+        schedule(() => {
+          words.forEach((item) => {
+            item.style.display = "none";
+          });
+
+          word.style.display = "inline-block";
+          show(word);
+        }, delay);
+
+        delay += 1400;
+      });
+
+      schedule(() => show(finalMessage), delay + 200);
+      schedule(() => show(replay), delay + 1100);
+    }
+
+    reset();
+
+    replay.addEventListener("click", playCelebration);
+
+    if ("IntersectionObserver" in window) {
+      const celebrationObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && !hasPlayed) {
+              playCelebration();
+              celebrationObserver.disconnect();
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+
+      celebrationObserver.observe(section);
+    } else {
+      playCelebration();
+    }
+  }
+
+
   /* ========================================================================
      4. DRAWER CONTROLS
      ======================================================================== */
