@@ -2041,8 +2041,8 @@ button {
 
 .celebration__confetti {
   position: absolute;
-  inset: -100px;
-  z-index: -1;
+  inset: 0;
+  z-index: 1;
   pointer-events: none;
 }
 
