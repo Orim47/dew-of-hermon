@@ -2124,3 +2124,57 @@ button {
     transition: none !important;
   }
 }
+
+
+/* CHRISTMAS CELEBRATION TEXT ANIMATIONS */
+
+.celebration__eyebrow,
+.celebration__title,
+.celebration__thankyou,
+.celebration__word,
+.celebration__final,
+.celebration__replay {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: celebrationTextReveal 1s ease forwards;
+}
+
+.celebration__title {
+  animation-delay: 0.3s;
+}
+
+.celebration__thankyou {
+  animation-delay: 0.8s;
+}
+
+.celebration__word {
+  animation-delay: 1.3s;
+}
+
+.celebration__final {
+  animation-delay: 1.8s;
+}
+
+.celebration__replay {
+  animation-delay: 2.3s;
+}
+
+@keyframes celebrationTextReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration__eyebrow,
+  .celebration__title,
+  .celebration__thankyou,
+  .celebration__word,
+  .celebration__final,
+  .celebration__replay {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
