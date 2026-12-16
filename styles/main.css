@@ -2178,3 +2178,33 @@ button {
     animation: none;
   }
 }
+
+
+/* CHRISTMAS CONFETTI FALLING ANIMATION */
+
+.celebration__confetti-piece {
+  position: absolute;
+  top: -30px;
+  display: block;
+  opacity: 0;
+  animation-name: celebrationConfettiFall;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+@keyframes celebrationConfettiFall {
+  0% {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+
+  85% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(85vh) rotate(720deg);
+  }
+}
+
