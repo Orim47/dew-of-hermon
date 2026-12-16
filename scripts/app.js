@@ -434,148 +434,207 @@
      3B. CHRISTMAS CELEBRATION EXPERIENCE
      ======================================================================== */
 
-  function initCelebration() {
-    const section = document.getElementById("celebration");
-    if (!section) return;
+ function initCelebration() {
+  const section = document.getElementById("celebration");
+  if (!section) return;
 
-    const eyebrow = section.querySelector(".celebration__eyebrow");
-    const title = section.querySelector(".celebration__title");
-    const confetti = section.querySelector(".celebration__confetti");
-    const thankyou = section.querySelector(".celebration__thankyou");
-    const languages = section.querySelector(".celebration__languages");
-    const words = Array.from(section.querySelectorAll(".celebration__word"));
-    const finalMessage = section.querySelector(".celebration__final");
-    const replay = section.querySelector("#celebrationReplay");
+  const eyebrow = section.querySelector(".celebration__eyebrow");
+  const title = section.querySelector(".celebration__title");
+  const confetti = section.querySelector(".celebration__confetti");
+  const thankyou = section.querySelector(".celebration__thankyou");
+  const languages = section.querySelector(".celebration__languages");
+  const words = Array.from(section.querySelectorAll(".celebration__word"));
+  const finalMessage = section.querySelector(".celebration__final");
 
-    if (!eyebrow || !title || !confetti || !thankyou ||
-        !languages || !finalMessage || !replay || !words.length) return;
+  if (!eyebrow || !title || !confetti || !thankyou ||
+      !languages || !finalMessage || !words.length) return;
 
-    const reducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
 
-    let hasPlayed = false;
-    let timers = [];
+  let hasPlayed = false;
+  let timers = [];
+  let fireworksTimer = null;
 
-    const hide = (element) => {
-      element.style.animation = "none";
-      element.style.transition = "none";
-      element.style.opacity = "0";
-      element.style.transform = "translateY(20px)";
-    };
+  const hide = (element) => {
+    element.style.animation = "none";
+    element.style.transition = "none";
+    element.style.opacity = "0";
+    element.style.transform = "translateY(20px)";
+  };
 
-    const show = (element) => {
-      element.style.transition = reducedMotion
-        ? "none"
-        : "opacity 700ms ease, transform 700ms ease";
+  const show = (element) => {
+    element.style.transition = reducedMotion
+      ? "none"
+      : "opacity 700ms ease, transform 700ms ease";
 
-      requestAnimationFrame(() => {
-        element.style.opacity = "1";
-        element.style.transform = "translateY(0)";
-      });
-    };
+    requestAnimationFrame(() => {
+      element.style.opacity = "1";
+      element.style.transform = "translateY(0)";
+    });
+  };
 
-    function reset() {
-      timers.forEach(clearTimeout);
-      timers = [];
+  function schedule(callback, delay) {
+    timers.push(setTimeout(callback, delay));
+  }
 
-      [eyebrow, title, thankyou, languages, finalMessage, replay]
-        .forEach(hide);
+  // Create a continuous shower of confetti.
+  function createConfetti() {
+    if (reducedMotion) return;
 
-      words.forEach((word) => {
-        word.style.display = "none";
-        hide(word);
-      });
+    const colours = [
+      "#6AC335",
+      "#3B7D19",
+      "#F48000",
+      "#FDC800",
+      "#C86400",
+      "#E8A5A5"
+    ];
 
-      confetti.replaceChildren();
+    const fragment = document.createDocumentFragment();
+
+    for (let i = 0; i < 65; i++) {
+      const piece = document.createElement("span");
+
+      piece.className = "celebration__confetti-piece";
+      piece.style.left = `${Math.random() * 100}%`;
+      piece.style.backgroundColor =
+        colours[Math.floor(Math.random() * colours.length)];
+      piece.style.animationDuration = `${4 + Math.random() * 4}s`;
+      piece.style.animationDelay = `${Math.random() * 6}s`;
+      piece.style.width = `${5 + Math.random() * 7}px`;
+      piece.style.height = `${8 + Math.random() * 9}px`;
+
+      fragment.appendChild(piece);
     }
 
-    function schedule(callback, delay) {
-      timers.push(setTimeout(callback, delay));
-    }
+    confetti.replaceChildren(fragment);
+  }
 
-    function createConfetti() {
-      if (reducedMotion) return;
+  // Launch one firework into the sky.
+  function launchFirework() {
+    if (reducedMotion) return;
+
+    const rocket = document.createElement("span");
+    rocket.className = "celebration__firework-rocket";
+
+    const left = 10 + Math.random() * 80;
+    const rise = 30 + Math.random() * 35;
+
+    rocket.style.left = `${left}%`;
+    rocket.style.setProperty("--rise", `${rise}vh`);
+
+    confetti.appendChild(rocket);
+
+    rocket.addEventListener("animationend", () => {
+      const burst = document.createElement("span");
+      burst.className = "celebration__firework-burst";
+      burst.style.left = `${left}%`;
+      burst.style.top = `${100 - rise}%`;
 
       const colours = [
-        "#6AC335",
-        "#3B7D19",
-        "#F48000",
         "#FDC800",
-        "#C86400",
+        "#F48000",
+        "#6AC335",
+        "#FFFFFF",
         "#E8A5A5"
       ];
 
-      const fragment = document.createDocumentFragment();
+      const colour = colours[
+        Math.floor(Math.random() * colours.length)
+      ];
 
-      for (let i = 0; i < 65; i++) {
-        const piece = document.createElement("span");
+      for (let i = 0; i < 24; i++) {
+        const spark = document.createElement("span");
+        const angle = (Math.PI * 2 * i) / 24;
+        const distance = 45 + Math.random() * 45;
 
-        piece.className = "celebration__confetti-piece";
-        piece.style.left = `${Math.random() * 100}%`;
-        piece.style.backgroundColor =
-          colours[Math.floor(Math.random() * colours.length)];
-        piece.style.animationDuration = `${3 + Math.random() * 3}s`;
-        piece.style.animationDelay = `${Math.random() * 1.5}s`;
-        piece.style.width = `${5 + Math.random() * 7}px`;
-        piece.style.height = `${8 + Math.random() * 9}px`;
+        spark.className = "celebration__firework-spark";
+        spark.style.setProperty("--spark-x", `${Math.cos(angle) * distance}px`);
+        spark.style.setProperty("--spark-y", `${Math.sin(angle) * distance}px`);
+        spark.style.backgroundColor = colour;
 
-        fragment.appendChild(piece);
+        burst.appendChild(spark);
       }
 
-      confetti.replaceChildren(fragment);
-    }
+      confetti.appendChild(burst);
+      rocket.remove();
 
-    function playCelebration() {
-      reset();
-      hasPlayed = true;
-
-      schedule(() => show(eyebrow), 200);
-      schedule(() => show(title), 450);
-      schedule(createConfetti, 900);
-      schedule(() => show(thankyou), 1700);
-
-      let delay = 2700;
-
-      words.forEach((word) => {
-        schedule(() => {
-          words.forEach((item) => {
-            item.style.display = "none";
-          });
-
-          word.style.display = "inline-block";
-          show(word);
-        }, delay);
-
-        delay += 1400;
-      });
-
-      schedule(() => show(finalMessage), delay + 200);
-      schedule(() => show(replay), delay + 1100);
-    }
-
-    reset();
-
-    replay.addEventListener("click", playCelebration);
-
-    if ("IntersectionObserver" in window) {
-      const celebrationObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting && !hasPlayed) {
-              playCelebration();
-              celebrationObserver.disconnect();
-            }
-          });
-        },
-        { threshold: 0.25 }
-      );
-
-      celebrationObserver.observe(section);
-    } else {
-      playCelebration();
-    }
+      setTimeout(() => burst.remove(), 1600);
+    }, { once: true });
   }
+
+  function startFireworks() {
+    if (reducedMotion || fireworksTimer) return;
+
+    launchFirework();
+
+    // Keep launching fireworks at intervals.
+    fireworksTimer = setInterval(launchFirework, 1800);
+  }
+
+  function playCelebration() {
+    if (hasPlayed) return;
+    hasPlayed = true;
+
+    [eyebrow, title, thankyou, languages, finalMessage].forEach(hide);
+
+    words.forEach((word) => {
+      word.style.display = "none";
+      hide(word);
+    });
+
+    schedule(() => show(eyebrow), 200);
+    schedule(() => show(title), 450);
+    schedule(createConfetti, 900);
+    schedule(startFireworks, 1200);
+    schedule(() => show(thankyou), 1700);
+
+    let delay = 2700;
+
+    words.forEach((word) => {
+      schedule(() => {
+        words.forEach((item) => {
+          item.style.display = "none";
+        });
+
+        word.style.display = "inline-block";
+        show(word);
+      }, delay);
+
+      delay += 1400;
+    });
+
+    // The final greeting stays visible.
+    schedule(() => show(finalMessage), delay + 200);
+  }
+
+  [eyebrow, title, thankyou, languages, finalMessage].forEach(hide);
+  words.forEach((word) => {
+    word.style.display = "none";
+    hide(word);
+  });
+
+  // Start the celebration when visitors reach this section.
+  if ("IntersectionObserver" in window) {
+    const celebrationObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !hasPlayed) {
+            playCelebration();
+            celebrationObserver.disconnect();
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+
+    celebrationObserver.observe(section);
+  } else {
+    playCelebration();
+  }
+}
 
 
   /* ========================================================================
