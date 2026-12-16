@@ -767,8 +767,9 @@
       .replace(/"/g, "&quot;");
   }
 
-  buildNavigation();
+    buildNavigation();
   buildChapters();
   buildClosing();
+  initCelebration();
   initObservers();
 })();
