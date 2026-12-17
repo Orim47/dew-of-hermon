@@ -2166,6 +2166,69 @@ button {
   }
 }
 
+/* FIREWORKS: ROCKETS AND BURSTS */
+
+.celebration__firework-rocket {
+  position: absolute;
+  bottom: 0;
+  width: 3px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(
+    to top,
+    transparent,
+    #FDC800,
+    #FFFFFF
+  );
+  box-shadow: 0 0 10px #FDC800;
+  animation: fireworkRocketRise 900ms ease-out forwards;
+}
+
+@keyframes fireworkRocketRise {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(calc(-1 * var(--rise)));
+  }
+}
+
+.celebration__firework-burst {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.celebration__firework-spark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 8px currentColor;
+  animation: fireworkSparkBurst 1400ms ease-out forwards;
+}
+
+@keyframes fireworkSparkBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--spark-x), var(--spark-y)) scale(0);
+  }
+}
+
+/* Hide the replay button */
+.celebration__replay {
+  display: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .celebration__eyebrow,
   .celebration__title,
