@@ -173,9 +173,9 @@ window.TERM_DATA = {
       ]
     },
     {
-      id: "eko-edu-day",
+      id: "eco-edu-day",
       index: "04",
-      title: "Eko Edu Day: Entrepreneurship Skills",
+      title: "Eco Edu Day: Entrepreneurship Skills",
       shortTitle: "Eko Edu Day: Entrepreneurship",
       date: "12 October 2026",
       focusArea: "Practical Commerce & Financial Literacy",
