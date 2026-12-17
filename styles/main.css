@@ -2361,3 +2361,60 @@ button {
     font-size: 2.2rem;
   }
 }
+
+
+/* CHRISTMAS CELEBRATION - FINAL TYPOGRAPHY OVERRIDE */
+
+.celebration__eyebrow {
+  font-family: "Montserrat", sans-serif !important;
+  color: #A7833F !important;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.celebration__title {
+  font-family: "Playfair Display", Georgia, serif !important;
+  color: #234735 !important;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.celebration__thankyou {
+  font-family: "Cinzel", Georgia, serif !important;
+  color: #A7833F !important;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.celebration__word {
+  font-family: "Playfair Display", Georgia, serif !important;
+  color: #9B7130 !important;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.celebration__final {
+  font-family: "Playfair Display", Georgia, serif !important;
+  color: #234735 !important;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 600px) {
+  .celebration__title {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .celebration__thankyou {
+    font-size: clamp(2.3rem, 10vw, 3.5rem);
+  }
+
+  .celebration__word {
+    font-size: 1.8rem;
+  }
+
+  .celebration__final {
+    font-size: 2.2rem;
+  }
+}
+
