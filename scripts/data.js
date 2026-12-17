@@ -588,7 +588,7 @@ window.TERM_DATA = {
 
     {
       id: "co-curricular-clubs",
-      index: "08",
+      index: "09",
       title: "Swimming & Co-Curricular Club Activities",
       shortTitle: "Swimming & Co-Curricular Clubs",
       date: "Term-Long",
