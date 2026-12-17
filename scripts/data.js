@@ -897,7 +897,7 @@ window.TERM_DATA = {
         "We brought the term to a beautiful close with our memorable Christmas Carol Party, themed 'From Vanity to Jesus.' The occasion featured inspiring presentations and wonderful performances by our students, beautifully capturing the true message and meaning of Christmas. We were also delighted to welcome our parents, whose presence and support made the celebration even more special. We are sincerely grateful to God for the success of the event and for a fruitful and successful term. Thank you to our parents, staff and students for making the occasion memorable. Wishing our entire school community a joyful Christmas celebration and a prosperous New Year!",
       photos: [
         {
-          src: "photos/Christmas_Carol/christmas ca1.heic",
+          src: "photos/Christmas_Carol/christmas ca1.jpg",
           w: 810,
           h: 1080,
           focal: "center",
@@ -905,7 +905,7 @@ window.TERM_DATA = {
           caption: "A special moment from our Christmas Carol celebration."
         },
         {
-          src: "photos/Christmas_Carol/christmas ca2.heic",
+          src: "photos/Christmas_Carol/christmas ca2.jpg",
           w: 810,
           h: 1080,
           focal: "center",
@@ -921,7 +921,7 @@ window.TERM_DATA = {
           caption: "Our students sharing inspiring presentations."
         },
         {
-          src: "photos/Christmas_Carol/christmas ca4.heic",
+          src: "photos/Christmas_Carol/christmas ca4.jpg",
           w: 810,
           h: 1080,
           focal: "center",
@@ -945,7 +945,7 @@ window.TERM_DATA = {
           caption: "A beautiful gathering of our school community."
         },
         {
-          src: "photos/Christmas_Carol/christmas ca7.heic",
+          src: "photos/Christmas_Carol/christmas ca7.jpg",
           w: 810,
           h: 1080,
           focal: "center",
@@ -977,7 +977,7 @@ window.TERM_DATA = {
           caption: "Beautiful moments shared by our school community."
         },
         {
-          src: "photos/Christmas_Carol/christmas ca11.heic",
+          src: "photos/Christmas_Carol/christmas ca11.jpg",
           w: 810,
           h: 1080,
           focal: "center",
