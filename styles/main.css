@@ -1994,7 +1994,7 @@ button {
 
 
 /* =========================================
-   CHRISTMAS END-OF-TERM CELEBRATION
+   CHRISTMAS CELEBRATION
 ========================================= */
 
 .celebration {
@@ -2008,7 +2008,11 @@ button {
   justify-content: center;
   text-align: center;
   background:
-    radial-gradient(ellipse at 50% 45%, rgba(253, 200, 0, 0.10), transparent 55%),
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(253, 200, 0, 0.12),
+      transparent 55%
+    ),
     var(--bg-ivory);
 }
 
@@ -2021,229 +2025,99 @@ button {
 }
 
 .celebration__eyebrow {
-  margin: 0 0 24px;
-  color: var(--green-deep);
-  font-size: 0.75rem;
+  margin-bottom: 20px;
+  color: var(--accent-gold, #b99535);
+  font-size: 0.8rem;
   font-weight: 700;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
+  opacity: 0;
 }
 
 .celebration__title {
-  max-width: 780px;
-  margin: 0 auto 48px;
-  color: var(--bg-charcoal);
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  max-width: 760px;
+  margin: 0 auto 30px;
+  color: var(--text-dark, #26352d);
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2.2rem, 6vw, 4.8rem);
   font-weight: 500;
-  line-height: 1.05;
+  line-height: 1.15;
+  opacity: 0;
 }
+
+.celebration__thankyou {
+  margin: 35px 0;
+  color: var(--text-dark, #26352d);
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  opacity: 0;
+}
+
+.celebration__languages {
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.celebration__word {
+  color: var(--text-dark, #26352d);
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  font-weight: 500;
+  opacity: 0;
+}
+
+.celebration__final {
+  margin: 45px auto 30px;
+  color: var(--text-dark, #26352d);
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(1.8rem, 5vw, 3.5rem);
+  line-height: 1.25;
+  opacity: 0;
+}
+
+.celebration__replay {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 14px 28px;
+  border: 1px solid var(--text-dark, #26352d);
+  border-radius: 50px;
+  background: transparent;
+  color: var(--text-dark, #26352d);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  opacity: 0;
+  transition:
+    background 250ms ease,
+    color 250ms ease,
+    transform 250ms ease;
+}
+
+.celebration__replay:hover {
+  background: var(--text-dark, #26352d);
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   CONFETTI
+========================================= */
 
 .celebration__confetti {
   position: absolute;
   inset: 0;
   z-index: 1;
+  overflow: hidden;
   pointer-events: none;
 }
-
-.celebration__thankyou {
-  margin: 0 0 24px;
-  color: var(--green-deep);
-  font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: clamp(2.5rem, 8vw, 6rem);
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.celebration__languages {
-  min-height: 65px;
-  margin: 28px 0 55px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.celebration__word {
-  color: var(--orange-deep);
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(1.8rem, 4vw, 2.8rem);
-  font-weight: 600;
-}
-
-.celebration__final {
-  margin: 0 0 38px;
-  color: var(--bg-charcoal);
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2.2rem, 6vw, 4.5rem);
-  font-weight: 600;
-  line-height: 1.1;
-}
-
-.celebration__final span {
-  color: var(--gold-deep);
-}
-
-.celebration__replay {
-  padding: 14px 26px;
-  border: 1px solid var(--green-deep);
-  border-radius: 40px;
-  background: transparent;
-  color: var(--green-deep);
-  font: inherit;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 250ms ease, color 250ms ease;
-}
-
-.celebration__replay:hover {
-  background: var(--green-deep);
-  color: white;
-}
-
-@media (max-width: 767px) {
-  .celebration {
-    min-height: 75vh;
-    padding: 80px 20px;
-  }
-
-  .celebration__title {
-    margin-bottom: 38px;
-  }
-
-  .celebration__languages {
-    margin: 24px 0 42px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .celebration *,
-  .celebration *::before,
-  .celebration *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
-
-/* CHRISTMAS CELEBRATION TEXT ANIMATIONS */
-
-.celebration__eyebrow,
-.celebration__title,
-.celebration__thankyou,
-.celebration__word,
-.celebration__final,
-.celebration__replay {
-  opacity: 0;
-  transform: translateY(25px);
-  animation: celebrationTextReveal 1s ease forwards;
-}
-
-.celebration__title {
-  animation-delay: 0.3s;
-}
-
-.celebration__thankyou {
-  animation-delay: 0.8s;
-}
-
-.celebration__word {
-  animation-delay: 1.3s;
-}
-
-.celebration__final {
-  animation-delay: 1.8s;
-}
-
-.celebration__replay {
-  animation-delay: 2.3s;
-}
-
-@keyframes celebrationTextReveal {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* FIREWORKS: ROCKETS AND BURSTS */
-
-.celebration__firework-rocket {
-  position: absolute;
-  bottom: 0;
-  width: 3px;
-  height: 45px;
-  border-radius: 50%;
-  background: linear-gradient(
-    to top,
-    transparent,
-    #FDC800,
-    #FFFFFF
-  );
-  box-shadow: 0 0 10px #FDC800;
-  animation: fireworkRocketRise 900ms ease-out forwards;
-}
-
-@keyframes fireworkRocketRise {
-  from {
-    opacity: 1;
-    transform: translateY(0);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(calc(-1 * var(--rise)));
-  }
-}
-
-.celebration__firework-burst {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  pointer-events: none;
-}
-
-.celebration__firework-spark {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  box-shadow: 0 0 8px currentColor;
-  animation: fireworkSparkBurst 1400ms ease-out forwards;
-}
-
-@keyframes fireworkSparkBurst {
-  0% {
-    opacity: 1;
-    transform: translate(0, 0) scale(1);
-  }
-  100% {
-    opacity: 0;
-    transform: translate(var(--spark-x), var(--spark-y)) scale(0);
-  }
-}
-
-/* Hide the replay button */
-.celebration__replay {
-  display: none !important;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .celebration__eyebrow,
-  .celebration__title,
-  .celebration__thankyou,
-  .celebration__word,
-  .celebration__final,
-  .celebration__replay {
-    opacity: 1;
-    transform: none;
-    animation: none;
-  }
-}
-
-
-/* CHRISTMAS CONFETTI FALLING ANIMATION */
 
 .celebration__confetti-piece {
   position: absolute;
@@ -2272,3 +2146,108 @@ button {
   }
 }
 
+/* =========================================
+   FIREWORK ROCKETS
+========================================= */
+
+.celebration__firework-rocket {
+  position: absolute;
+  bottom: 0;
+  width: 3px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(
+    to top,
+    transparent,
+    #fdc800,
+    #ffffff
+  );
+  box-shadow: 0 0 10px #fdc800;
+  animation: fireworkRocketRise 900ms ease-out forwards;
+}
+
+@keyframes fireworkRocketRise {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(calc(-1 * var(--rise)));
+  }
+}
+
+/* =========================================
+   FIREWORK BURSTS AND SPARKS
+========================================= */
+
+.celebration__firework-burst {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.celebration__firework-spark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 8px currentColor;
+  animation: fireworkSparkBurst 1400ms ease-out forwards;
+}
+
+@keyframes fireworkSparkBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(var(--spark-x), var(--spark-y)) scale(0);
+  }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+  .celebration {
+    min-height: 80vh;
+    padding: 85px 20px;
+  }
+
+  .celebration__title {
+    margin-bottom: 24px;
+  }
+
+  .celebration__thankyou {
+    letter-spacing: 0.08em;
+  }
+
+  .celebration__languages {
+    min-height: 75px;
+  }
+
+  .celebration__final {
+    margin-top: 35px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .celebration *,
+  .celebration *::before,
+  .celebration *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
