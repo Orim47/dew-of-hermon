@@ -176,7 +176,7 @@ window.TERM_DATA = {
       id: "eco-edu-day",
       index: "04",
       title: "Eco Edu Day: Entrepreneurship Skills",
-      shortTitle: "Eko Edu Day: Entrepreneurship",
+      shortTitle: "Eco Edu Day: Entrepreneurship",
       date: "12 October 2026",
       focusArea: "Practical Commerce & Financial Literacy",
       theme: "ivory",
@@ -884,12 +884,12 @@ window.TERM_DATA = {
     },
 
     {
-      id: "christmas-carol-party",
+      id: "christmas-carol",
       index: "10",
       title: "Christmas Carol Party",
       shortTitle: "Christmas Carol Party",
       date: "11 December 2026",
-      focusArea: "Christmas Celebration & the True Meaning of Christmas",
+      focusArea: "Christmas Celebration & Life Christmas",
       badgeNote: "From Vanity to Jesus",
       theme: "cream",
       layout: "folio",
