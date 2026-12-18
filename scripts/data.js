@@ -886,22 +886,22 @@ window.TERM_DATA = {
     {
       id: "christmas-carol",
       index: "10",
-      title: "Christmas Carol Party",
-      shortTitle: "Christmas Carol Party",
+      title: "Christmas Carol",
+      shortTitle: "Christmas Carol",
       date: "11 December 2026",
       focusArea: "Christmas Celebration & Life Christmas",
       badgeNote: "From Vanity to Jesus",
       theme: "cream",
       layout: "folio",
       description:
-        "We brought the term to a beautiful close with our memorable Christmas Carol Party, themed 'From Vanity to Jesus.' The occasion featured inspiring presentations and wonderful performances by our students, beautifully capturing the true message and meaning of Christmas. We were also delighted to welcome our parents, whose presence and support made the celebration even more special. We are sincerely grateful to God for the success of the event and for a fruitful and successful term. Thank you to our parents, staff and students for making the occasion memorable. Wishing our entire school community a joyful Christmas celebration and a prosperous New Year!",
+        "We brought the term to a beautiful close with our memorable Christmas Carol, themed 'From Vanity to Jesus.' The occasion featured inspiring presentations and wonderful performances by our students, beautifully capturing the true message and meaning of Christmas. We were also delighted to welcome our parents, whose presence and support made the celebration even more special. We are sincerely grateful to God for the success of the event and for a fruitful and successful term. Thank you to our parents, staff and students for making the occasion memorable. Wishing our entire school community a joyful Christmas celebration and a prosperous New Year!",
       photos: [
         {
           src: "photos/Christmas_Carol/christmas ca1.jpg",
           w: 810,
           h: 1080,
           focal: "center",
-          tag: "Christmas Carol Party",
+          tag: "Christmas Carol",
           caption: "A special moment from our Christmas Carol celebration."
         },
         {
