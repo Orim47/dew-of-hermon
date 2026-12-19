@@ -144,7 +144,7 @@ window.TERM_DATA = {
       theme: "soft-white",
       layout: "duet",
       description:
-        "Pictorial highlights showcase students dressed in traditional attire representing Nigeria's diverse cultures. The celebration honors cultural heritage and signifies unity—reflecting the principle that although students come from varied backgrounds, they stand together as one unified school community.",
+        "Pictorial highlights showcase students dressed in traditional attire representing Nigeria's diverse cultures. The celebration honours cultural heritage and signifies unity—reflecting the principle that although students come from varied backgrounds, they stand together as one unified school community.",
       photos: [
         {
           src: "photos/Independence/Independence Day_03.jpeg",
