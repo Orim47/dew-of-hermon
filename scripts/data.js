@@ -22,7 +22,7 @@ window.TERM_DATA = {
       captionText: "Independence Day Celebration — 2 October 2026"
     },
     intro:
-      "An interactive digital chronicle of our academic, cultural, and co-curricular life—celebrating students as they return to learn, honor heritage, practice entrepreneurship, champion healthy living, grow in responsibility, and thrive across every club."
+      "An interactive digital chronicle of our academic, cultural, and co-curricular life—celebrating students as they return to learn, honour heritage, practice entrepreneurship, champion healthy living, grow in responsibility, and thrive across every club."
   },
   closing: {
     eyebrow: "End of Term Gratitude",
