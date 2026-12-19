@@ -130,7 +130,7 @@ window.TERM_DATA = {
           h: 810,
           focal: "center 22%",
           tag: "Early Years",
-          caption: "Our ambassadors for the pre-school."
+          caption: "Our Ambassadors for the pre-school."
         }
       ]
     },
